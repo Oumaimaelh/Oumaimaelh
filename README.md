@@ -1,6 +1,6 @@
 # Hi there 👋
 
-- I'm Oumaima El hamdaoui
+- I'm Oumaima Elh
 - Interested in software development, reactive programming, cloud-native architectures, and cybersecurity
 
 ## 🛠️ Technologies and Tools
@@ -35,9 +35,3 @@
 ### AI Tools
 ![ChatGPT](https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white)
 ![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
-
-## 📌 Popular repositories
-
-[![Command-Line-Website](https://github-readme-stats.vercel.app/api/pin/?username=Oumaimaelh&repo=Command-Line-Website&theme=tokyonight&hide_border=true)](https://github.com/Oumaimaelh/Command-Line-Website)
-[![Groupe2_CTF](https://github-readme-stats.vercel.app/api/pin/?username=Oumaimaelh&repo=Groupe2_CTF&theme=tokyonight&hide_border=true)](https://github.com/Oumaimaelh/Groupe2_CTF)
-[![command_line](https://github-readme-stats.vercel.app/api/pin/?username=Oumaimaelh&repo=command_line&theme=tokyonight&hide_border=true)](https://github.com/Oumaimaelh/command_line/tree/master)
