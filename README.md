@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Oumaima Elh 👋
 
-<!--
-**Oumaimaelh/Oumaimaelh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile.
 
-Here are some ideas to get you started:
+## Featured Work
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [Command-Line-Website](https://github.com/Oumaimaelh/Command-Line-Website) — A JavaScript, HTML, and CSS website with a Linux terminal-inspired interface.
+- [Groupe2_CTF](https://github.com/Oumaimaelh/Groupe2_CTF) — A Shell-based CTF project.
+
+## GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Oumaimaelh&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Oumaimaelh&layout=compact&theme=tokyonight&hide_border=true)
