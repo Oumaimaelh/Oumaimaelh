@@ -1,6 +1,6 @@
 # Hi there 👋
 
-- I'm Oumaima Elh
+- I'm Oumaima El hamdaoui
 - Interested in software development, reactive programming, cloud-native architectures, and cybersecurity
 
 ## 🛠️ Technologies and Tools
